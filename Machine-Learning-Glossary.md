@@ -1,5 +1,9 @@
 ## Algorithm
-An “algorithm” is the computational procedure (like a recipe / set of instructions) that enables the model to be built from a given set of data
+An “algorithm” is the computational procedure (like a recipe / set of instructions) that enables the model to be built from a given set of data.
+Simply put, it is a series of steps (or set of rules) for solving or performing a task.
+
+## Artificial Intelligence 
+The theory and development of computer systems able to perform tasks that normally require human intelligence.
 	
 ## Classifier, Class/Category/Label
 Classification is one common type of machine learning, in which the goal is to build a “model” program that looks at an “input” (e.g., a picture) and outputs a label/category (e.g., “cat”) (meaning, “I think this picture contains a cat”). Such a model is called a “classifier.”
@@ -30,11 +34,12 @@ This approach can mean that fewer training examples are needed to build a model.
 This approach can be really useful when a person who’s an expert in some domain (e.g., an art historian, a curator) wants to build a machine learning model (e.g., a classifier) and has some examples they could use to train the model. They don’t need to know much about machine learning (no more than is in this document) or necessarily have a big, officially-labeled collection; they can start with a few examples, train on those, see what kind of model is produced, and iterate.
 	
 ## Machine learning	
-A family of computational techniques in which examples of things (called training data) are used to “program” a machine to do something (e.g., categorise things, generate new things, …) rather than a human programmer doing this task
+A family of computational techniques in which examples of things (called training data) are used to “program” a machine to do something (e.g., categorise things, generate new things, …) rather than a human programmer doing this task.
+
+Machine learning is a branch of artificial intelligence in which a computer generates rules and predictions based on raw data that has been fed into it.
 	
 ## Model	
 A machine learning “model” is the word typically used for this “program” that is learned from data (rather than written by a person)
-	
 		
 ## Train, Training	
 Training is the process by which an algorithm uses a dataset to build a model
