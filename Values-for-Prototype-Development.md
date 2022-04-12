@@ -1,4 +1,5 @@
-**Transparency**
+# **Transparency**
+***
 
 Transparency seems to be a cornerstone of the team’s thinking around the project. This relates to several aspects of the project. In terms of Machine Learning (ML) these are: 
 * Expressing where ML decisions are coming from.
@@ -15,3 +16,14 @@ There were also values discussed focusing on the transparency centred on the art
 * How have these been edited over time? 
 * What have these edits ‘done’ and what were the contexts of these?
 * Exploring acquisitions/the journey of an artwork. 
+
+# **Context**
+***
+
+Being able to explore the context of the art object in as detailed a way as possible was touched upon in several designs developed in the workshop. For the most part this goes hand in hand with transparency around an art object. 
+* Placing art objects and artists into wider contexts.
+* This includes visualisation of timelines
+* History, journey, language, power structures - of artworks, of descriptions, of acquisitions
+* Position/identity of curators, purchasers.
+* Explore the people who have been instrumental in this wider context. 
+
